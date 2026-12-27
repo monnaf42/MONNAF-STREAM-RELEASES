@@ -1,0 +1,35 @@
+{
+  "manifestVersion": 1,
+  "id": "monnaf.test.extension-manager-smoke",
+  "name": "MONNAF Test Extension",
+  "version": "1.0.0",
+  "description": "Harmless metadata-only test manifest for install, enable, disable, and remove UI. It does not provide streams or execute downloaded code.",
+  "developer": {
+    "name": "MONNAF STREAM Test",
+    "url": "https://github.com/monnaf42/MONNAF-STREAM"
+  },
+  "api": {
+    "minVersion": 1,
+    "maxVersion": 1
+  },
+  "categories": [
+    "metadata"
+  ],
+  "capabilities": [],
+  "permissions": [],
+  "entrypoint": {
+    "type": "builtin-adapter",
+    "adapterId": "monnaf.test.metadata"
+  },
+  "network": {
+    "allowedHosts": []
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "packageHash": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "contentPolicy": {
+    "authorization": "provider-authorized-only",
+    "drmBypass": false
+  }
+}
